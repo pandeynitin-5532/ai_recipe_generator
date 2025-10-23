@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+venv/
+.venv/
+
+# Ignore common artifacts
+__pycache__/
+*.pyc
+
+# Ignore generated model and data files
+*.h5
+*.pkl
